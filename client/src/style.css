@@ -1,0 +1,53 @@
+.container {
+  max-width: 600px;
+  margin: auto;
+  font-family: sans-serif;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #f4f4f4;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  margin: 6px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.selected {
+  background-color: #e6f7ff;
+}
+
+button {
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.remove {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+}
+
+.warning {
+  color: red;
+  font-weight: bold;
+}
